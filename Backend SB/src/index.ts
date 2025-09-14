@@ -2,6 +2,7 @@ import express from "express";
 import mongoose from "mongoose";
 import jwt from "jsonwebtoken";
 import { UserModel,ContentModel,LinkModel } from "./db";
+//@ts-ignore
 import {JWT_PASSWORD} from "./config";
 import {userMiddleware} from "./middleware";
 import {random} from "./utils";

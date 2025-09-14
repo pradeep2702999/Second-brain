@@ -1,5 +1,5 @@
 import mongoose,{model,Schema} from "mongoose";
-mongoose.connect("mongodb://localhost:27017/secondbrain")
+mongoose.connect("mongodb+srv://Pradeep:Pradeep%409@cluster0.6niv4vr.mongodb.net/")
 const UserSchema=new Schema({
     username:{type:String,unique:true},
     password:String
